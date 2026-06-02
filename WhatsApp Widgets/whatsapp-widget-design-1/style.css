@@ -1,0 +1,58 @@
+.wa-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    cursor:pointer;
+    z-index:999;
+}
+
+.wa-btn img{
+    width:100%;
+}
+
+.wa-popup{
+    position:fixed;
+    right:20px;
+    bottom:90px;
+    width:320px;
+    background:#fff;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+    border-radius:10px;
+    display:none;
+    z-index:999;
+}
+
+.wa-header{
+    background:#25D366;
+    color:#fff;
+    padding:15px;
+    font-size:18px;
+}
+
+.wa-header span{
+    float:right;
+    cursor:pointer;
+}
+
+.wa-body{
+    padding:15px;
+}
+
+.wa-body textarea{
+    width:100%;
+    height:100px;
+    resize:none;
+    padding:10px;
+}
+
+.wa-body button{
+    width:100%;
+    background:#25D366;
+    color:#fff;
+    border:none;
+    padding:12px;
+    margin-top:10px;
+    cursor:pointer;
+}

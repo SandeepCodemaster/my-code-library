@@ -1,0 +1,6 @@
+WhatsApp Floating Widget
+
+Features:
+- Prefilled message
+- Popup chat box
+- Mobile responsive
